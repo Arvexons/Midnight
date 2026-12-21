@@ -1,14 +1,9 @@
 {
   "name": "Midnight Starfield 4K",
-  "description": "OLED black with sapphire-blue accents and a portrait starfield wallpaper.",
-  "preview": "assets/midnight-starfield.jpg",
+  "description": "OLED black with blue accents and a 4K starfield background.",
+  "preview": "midnight-starfield.jpg",
   "readme": "README.md",
   "usercss": "user.css",
   "schemes": "color.ini",
-  "tags": [
-    "dark",
-    "oled",
-    "space",
-    "blue"
-  ]
+  "tags": ["dark", "oled", "space", "blue"]
 }
