@@ -1,55 +1,73 @@
-/* Midnight Starfield: explicit background image for Marketplace and desktop. */
 :root {
   --midnight-blue: #559BFF;
   --midnight-panel: rgba(0,0,0,.13);
   --midnight-hover: rgba(40,104,170,.22);
 }
+
 html, body {
   background-color: #000 !important;
 }
+
 body {
-  background-image: url("assets/midnight-starfield.jpg") !important;
+  background-image: url("https://raw.githubusercontent.com/Arvexons/Midnight/main/midnight-starfield.jpg") !important;
   background-position: center center !important;
   background-repeat: no-repeat !important;
   background-size: cover !important;
   background-attachment: fixed !important;
 }
+
 #main, .Root, .Root__top-container, .Root__main-view,
 .main-view-container, .main-view-container__scroll-node,
-.main-view-container__scroll-node-child, .main-home-homeHeader,
-.main-topBar-background, .main-home-filterChipsContainer,
-.main-entityHeader-backgroundColor, .main-actionBarBackground-background,
+.main-view-container__scroll-node-child,
+.main-home-homeHeader, .main-topBar-background,
+.main-home-filterChipsContainer,
+.main-entityHeader-backgroundColor,
+.main-actionBarBackground-background,
 .main-home-content, .main-entityHeader-overlay {
   background: transparent !important;
   background-color: transparent !important;
 }
+
 .Root__main-view {
   background-color: var(--midnight-panel) !important;
 }
-.Root__nav-bar, .Root__right-sidebar, .main-yourLibraryX-libraryContainer,
-.main-yourLibraryX-entryPoints, .main-navBar-navBar,
-.Root__now-playing-bar, .main-nowPlayingBar-nowPlayingBar,
-.main-nowPlayingBar-container, .main-globalNav-globalNav {
+
+.Root__nav-bar, .Root__right-sidebar,
+.main-yourLibraryX-libraryContainer,
+.main-yourLibraryX-entryPoints,
+.main-navBar-navBar, .Root__now-playing-bar,
+.main-nowPlayingBar-nowPlayingBar,
+.main-nowPlayingBar-container,
+.main-globalNav-globalNav {
   background: rgba(0,0,0,.86) !important;
 }
-.main-trackList-trackListRow:hover, .main-card-card:hover,
+
+.main-trackList-trackListRow:hover,
+.main-card-card:hover,
 .main-yourLibraryX-listItem:hover {
   background-color: var(--midnight-hover) !important;
 }
+
 .main-trackList-trackListRow[aria-selected="true"],
 .main-trackList-trackListRow:focus-within {
   background-color: rgba(25,65,109,.42) !important;
 }
-.main-playButton-PlayButton, .main-playButton-PlayButton button,
+
+.main-playButton-PlayButton,
+.main-playButton-PlayButton button,
 button[data-testid="play-button"] {
   --background-base: #559BFF;
   --background-highlight: #8BBEFF;
-  --background-press: #3988d9;
+  --background-press: #3988D9;
   --text-base: #000000;
 }
+
 .main-playbackBarProgressBar-progressBar,
 .main-progressBar-progressBarBg,
 .main-volumeBar-progressBar {
   --fg-color: #559BFF;
 }
-a:hover { color: #8BBEFF; }
+
+a:hover {
+  color: #8BBEFF;
+}
